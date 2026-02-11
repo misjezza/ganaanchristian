@@ -1,0 +1,16 @@
+records 
+- student information
+- information
+- grades
+
+Instructors
+- grading system
+
+
+QUIZ - 30%
+CLASS PARTICIPATION - 20 
+PROJECT - 20
+ASS - 10
+EXAM 20
+
+

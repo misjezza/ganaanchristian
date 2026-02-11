@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title> ATWOC PORTAL </title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <link href="assets/img/atwoc.png" rel="icon">
+  <link href="assets/img/atwoc.png" rel="apple-touch-icon">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.gstatic.com" rel="preconnect">
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Nunito:300,300i,400,400i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="assets/vendor/quill/quill.snow.css" rel="stylesheet">
+  <link href="assets/vendor/quill/quill.bubble.css" rel="stylesheet">
+  <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet">
+  <link href="assets/vendor/simple-datatables/style.css" rel="stylesheet">
+
+  <!-- Template Main CSS File -->
+  <link href="assets/css/style.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: NiceAdmin
+  * Updated: May 30 2023 with Bootstrap v5.3.0
+  * Template URL: https://bootstrapmade.com/nice-admin-bootstrap-admin-html-template/
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+
+</head>
+
+<style>
+  table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+  }
+  </style>
+  <body>
+
+      <main>
+    <div class="container">
+
+      <table style="width:100%">
+
+         <tr>
+             <th colspan="3" style="text-align: center;">
+                <b>MINISTER'S CREDENTIAL APPLICATION FORM </b> 
+              </th>
+              <th style="text-align: right;">
+                <b> Minister's Id No:</b> <span style="margin-right:2%;color: red;"> ".$data['ministersidno']." </span>
+                <br>
+                <b> FOR: </b><span style="margin-right:5%; color: red;"> ".$data['fornewapp']." </span>
+              </th>
+          </tr>
+          <tr>
+             <td> </td>
+              <td> </td>
+               <td> </td>
+             <td rowspan="1" style="text-align: right;width: 260px;"> 
+               <img src='ministersig/".$data['ministersidno']."/".str_replace('%20',' ',$data['Name']).".jpg' style='width:50%;height:85%;padding-left: 6%;padding-top: 6%;'>
+             </td>
+          </tr>
+  <tr>
+    <th colspan="4"> PERSONAL INFORMATION</th>
+  </tr>
+  <tr>
+    <td style="text-align: left;width: 260px;"> NAME </td>
+    <td colspan="3" style="color:blue;" > ".$data['Name']." </td>
+  </tr>
+  <tr>
+    <td > BIRTHDATE </td>
+    <td style="color:blue;">".$data['birthdate']."  </td>
+    <td style="text-align: right;"> GENDER </td>
+    <td style="color:blue;"> ".$data['Gender']."  </td>
+  </tr>
+  <tr>
+    <td > PLACE OF BIRTH </td>
+    <td colspan="3" style="color:blue;"> ".$data['birthplace']." </td>
+  </tr>
+  <tr>
+    <td > MAILING ADDRESS </td>
+    <td style="text-align: center;color:blue;"> ".$data['street']." </td>
+    <td >  </td>
+    <td style="text-align: center;color:blue;"> ".$data['brgy']." </td>
+  </tr>
+  <tr>
+    <td style="text-align: center;"> </td>
+    <td style="text-align: center;"> STREET </td>
+    <td style="text-align: center;"> </td>
+    <td style="text-align: center;"> BARANGAY </td>
+  </tr>
+   <tr>
+    <td > </td>
+    <td style="text-align: center;color:blue;"> ".$data['cityMunicipality']." </td>
+    <td style="text-align: center;color:blue;"> ".$data['province']." </td>
+    <td style="text-align: center;color:blue;"> ".$data['zipcode']." </td>
+  </tr>
+   <tr>
+    <td > </td>
+    <td style="text-align: center;"> CITY OR TOWN </td>
+    <td style="text-align: center;"> PROVINCE </td>
+    <td style="text-align: center;"> ZIP CODE </td>
+  </tr>
+  <tr>
+    <td > CONTACT NUMBER </td>
+    <td style="color:blue;"> ".$data['contactno']." </td>
+    <td >  </td>
+    <td >  </td>
+  </tr>
+  <tr>
+    <td > FAX/EMAIL </td>
+    <td style="color:blue;"> ".$data['faxemail']." </td>
+    <td >  </td>
+    <td >  </td>
+  </tr>
+  <tr>
+    <td > CIVIL STATUS </td>
+    <td style="color:blue;"> ".$data['civilstatus']." </td>
+    <td >  </td>
+    <td >  </td>
+  </tr>
+
+   <tr>
+    <td > NAME OF SPOUSE  </td>
+    <td style="color:blue;"> ".$data['spouse']."  </td>
+    <td > DATE OF BIRTH </td>
+    <td style="color:blue;">  ".$data['birthdateofspouse']."  </td>
+  </tr>
+
+   <tr>
+    <td colspan="4"> NO OF DEPENDENTS</td>
+  </tr>
+<tr>
+    <td style="color:blue;">  ".$data['NoofDependent']."  </td>
+    <td colspan="2" style="color:blue;"> ".$data['childinfo_1'] </td>
+    <td style="color:blue;"> ".$data['Age']." </td>
+  </tr>
+
+  <tr>
+    <th colspan="4"> EDUCATION (Includes: Bible School,trade school or correspondence schools) </th>
+  </tr>
+   <tr>
+    <td colspan="2" style="color:blue;"> ".$data['educ1']."  </td>
+     <td style="text-align: right;"> year   </td>
+    <td colspan="2" style="color:blue;"> ".$data['educYear1']."</td>
+
+  </tr>
+  <tr>
+    <td colspan="2"  style="color:blue;"> ".$data['educ2']."  </td>
+     <td style="text-align: right;"> year   </td>
+    <td colspan="2" style="color:blue;"> ".$data['educYear2']." </td>
+  </tr>
+  <tr>
+    <td colspan="2"  style="color:blue;"> ".$data['educ3']."  </td>
+     <td style="text-align: right;"> year   </td>
+    <td colspan="2" style="color:blue;"> ".$data['educYear3']." </td>
+  </tr>
+
+   <tr>
+    <th colspan="4"> EMPLOYMENT HISTORY</th>
+  </tr>
+   <tr>
+    <td colspan="2" style="color:blue;"> ".$data['emphistory1']."  </td>
+     <td style="text-align: right;"> year   </td>
+    <td colspan="2" style="color:blue;"> ".$data['emphistoryyear1']." </td>
+
+  </tr>
+  <tr>
+    <td colspan="2" style="color:blue;"> ".$data['emphistory2']."  </td>
+     <td style="text-align: right;"> year   </td>
+    <td colspan="2" style="color:blue;"> ".$data['emphistoryyear2']." </td>
+  </tr>
+  <tr>
+    <td colspan="2" style="color:blue;"> ".$data['emphistory3']."  </td>
+     <td style="text-align: right;"> year   </td>
+    <td colspan="2" style="color:blue;"> ".$data['emphistoryyear3']." </td>
+  </tr>
+
+<tr>
+    <td> WHEN WERE YOU BORN AGAIN  </td>
+     <td colspan="3" style="color:blue;">  ".$data['wwybornagain']."  </td>
+
+  </tr>
+
+  <tr>
+    <td > WHEN WERE YOU FILLED WITH THE HOLY SPIRIT (ACTS 2:4)  </td>
+<<<<<<< Updated upstream
+     <td colspan="3" style="color:blue;"> ".$data['wwyfwtheHolySpirit']."   </td>
+=======
+     <td colspan="3" style="color:blue;"> ".$data['wwyfwtheHolySpirit']   </td>
+>>>>>>> Stashed changes
+
+  </tr>
+
+  <tr>
+    <th colspan="4"> CHURCH INFORMATION</th>
+  </tr>
+<tr>
+    <td> REGIONAL DIRECTOR </td>
+<<<<<<< Updated upstream
+     <td colspan="3" style="color:blue;"> ".$data['regiondirectors']."   </td>
+=======
+     <td colspan="3" style="color:blue;">  ".$data['regiondirectors']."  </td>
+>>>>>>> Stashed changes
+  </tr>
+  <tr>
+    <td> PASTOR'S NAME </td>
+     <td style="color:blue;">  ".$data['churchpastorsname']."  </td>
+      <td style="text-align:right;"> CONTACT NO </td>
+<<<<<<< Updated upstream
+     <td style="color:blue;">  ".$data['churchcontactno']."  </td>
+  </tr>
+   <tr>
+    <td> CHURCH NAME </td>
+     <td colspan="3" style="text-align: center;color:blue;">  ".$data['churchpastorsname'].  </td>
+  </tr>
+  <tr>
+    <td> APPROX NUMBER OF MEMBERS </td>
+     <td colspan="3" style="color:blue;"> ".$data['approxmembers']."   </td>
+  </tr>
+  <tr>
+    <td > CHURCH ADDRESS </td>
+    <td style="text-align: center;color:blue;">  ".$data['churchstreet']."  </td>
+    <td >  </td>
+    <td style="text-align: center;color:blue;">  ".$data['churchbrgy']."  </td>
+=======
+     <td style="color:blue;"> ".$data['churchcontactno']."   </td>
+  </tr>
+   <tr>
+    <td> CHURCH NAME </td>
+     <td colspan="3" style="color:blue;">  ".$data['churchname']."  </td>
+  </tr>
+  <tr>
+    <td> APPROX NUMBER OF MEMBERS </td>
+     <td colspan="3" style="color:blue;">  ".$data['approxmembers']."  </td>
+  </tr>
+  <tr>
+    <td > CHURCH ADDRESS </td>
+    <td style="text-align: center;color:blue;"> ".$data['churchstreet']." </td>
+    <td >  </td>
+    <td style="text-align: center;color:blue;">  ".$data['churchbrgy']." </td>
+>>>>>>> Stashed changes
+  </tr>
+  <tr>
+    <td > </td>
+    <td style="text-align: center;"> STREET </td>
+    <td > </td>
+    <td style="text-align: center;"> BARANGAY </td>
+  </tr>
+   <tr>
+    <td > </td>
+<<<<<<< Updated upstream
+    <td style="text-align: center;color:blue;"> ".$data['churchstreet']."  </td>
+    <td style="text-align: center;color:blue;"> ".$data['churchcitymunicipality']."  </td>
+    <td style="text-align: center;color:blue;">  ".$data['churchprovince']."  </td>
+=======
+    <td style="text-align: center;color:blue;"> ".$data['churchcitymunicipality']." </td>
+    <td style="text-align: center;color:blue;"> ".$data['churchprovince']." </td>
+    <td style="text-align: center;color:blue;"> ".$data['churchzipcode']." </td>
+>>>>>>> Stashed changes
+  </tr>
+   <tr>
+    <td > </td>
+    <td style="text-align: center;"> CITY OR TOWN </td>
+    <td style="text-align: center;"> PROVINCE </td>
+    <td style="text-align: center;"> ZIP CODE </td>
+  </tr>
+  <tr>
+    <td> CHURCH STATUS WITH ATWOC </td>
+<<<<<<< Updated upstream
+     <td colspan="3" style="text-align: center;color:blue;">  ".$data['relationtoATWOC']."    </td>
+  </tr>
+  <tr>
+    <td> DATE OF RENEWAL </td>
+     <td style="text-align: center;color:blue;"> ".$data['dateofrenewal']."   </td>
+      <td> NEXT RENEWAL DATE </td>
+     <td style="text-align: center;color:blue;">".$data['nextrenewal']."   </td>
+=======
+     <td colspan="3" style="text-align: center;color:blue;">  ".$data['relationtoATWOC']." </td>
+  </tr>
+  <tr>
+    <td> DATE OF RENEWAL </td>
+     <td style="text-align: center;color:blue;">  ".$data['dateofrenewal']."   </td>
+      <td> NEXT RENEWAL DATE </td>
+     <td style="text-align: center;color:blue;">   ".$data['nextrenewal']." </td>
+>>>>>>> Stashed changes
+  </tr>
+
+  <tr>
+    <th colspan="4"> FIELD OF MINISTRY </th>
+  </tr>
+  <tr>
+    <td>PRESENT FIELD OF MINISTRY </td>
+    <td>  ".$data['ministryname']."  </td>
+    <td>  DESCRIBE  </td>
+    <td>  ".$data['descrbelow']."  </td>
+  </tr>
+  <tr>
+    <td> ACTIVITY </td>
+<<<<<<< Updated upstream
+     <td colspan="3" style="text-align: center;color:blue;">    </td>
+  </tr>"$.$data['ministryname']." 
+=======
+     <td colspan="3"> ".$data['activity']." </td>
+  </tr>
+>>>>>>> Stashed changes
+   <tr>
+    <td> ARE YOU COMMITTED TO LOCAL CHURCH? </td>
+    <td style="color:blue;">  ".$data['committedtoLocalchurch']."  </td>
+    <td>  TO WHAT LEVEL?  </td>
+    <td style="color:blue;"> ".$data['level']." </td>
+  </tr>
+  <tr>
+    <td> PLEASE DESCRIBE THE CALL OF GOD IN YOUR LIFE </td>
+     <td colspan="3" style="color:blue;"> ".$data['describecalling']." </td>
+  </tr>
+
+   <tr>
+    <th colspan="4"> MINISTERIAL EXPERIENCE </th>
+  </tr>
+ <tr>
+    <td> PREVIOUS MINISTERIAL EXPERIENCE </td>
+<<<<<<< Updated upstream
+     <td colspan="3" style="color:blue;"> 
+     ".$data['no']." - ".$data['prevminexperience']."</td>
+
+  </tr>
+  <tr>
+    <td> HAVE YOU BEEN LICENSED THROUGH ANOTHER ORGANIZATION? </td>
+     <td colspan="3" style="color:blue;"> ".$data['anotherorganization']." </td>
+=======
+     <td style="color:blue;"> ".$data['no']." </td>
+     <td colspan="2" style="color:blue;"> ".$data['prevminexperience']." </td>
+  </tr>
+  <tr>
+    <td> HAVE YOU BEEN LICENSED THROUGH ANOTHER ORGANIZATION? </td>
+     <td colspan="3" style="color:blue;">".$data['anotherorganization']."</td>
+>>>>>>> Stashed changes
+  </tr>
+
+  <tr>
+    <td style="text-align:right;"> WITH WHOM  </td>
+    <td style="text-align:right;color:blue;"> ".$data['withwhom_anotherorg']." </td>
+    <td>DATE  </td>
+<<<<<<< Updated upstream
+    <td  style="color:blue;">  ".$data['anotherorgdate']."  </td>
+=======
+    <td  style="color:blue;"> ".$data['anotherorgdate']." </td>
+>>>>>>> Stashed changes
+  </tr>
+
+   <tr>
+    <td> HAVE YOU BEEN ORDAINED THROUGH ANOTHER ORGANIZATION?</td>
+<<<<<<< Updated upstream
+     <td colspan="3" style="text-align:right;color:blue;">  ".$data['ordainedthruanotherorg']."  </td>
+=======
+     <td colspan="3" style="text-align:right;color:blue;">".$data['ordainedthruanotherorg']."</td>
+>>>>>>> Stashed changes
+  </tr>
+ <tr>
+    <td style="text-align:right;"> WITH WHOM  </td>
+    <td style="text-align:right;color:blue;"> ".$data['withwhom_ordained']." </td>
+    <td>DATE  </td>
+<<<<<<< Updated upstream
+    <td  style="color:blue;">  ".$data['ordaineddate_anoorg']."  </td>
+  </tr>
+  <tr>
+    <td> WHY HAVE YOU CHOSEN MKMI, INC. OR ATWOC FOR MINISTERIAL PAPER? </td>
+     <td colspan="3" style="color:blue;">  ".$data['whyChoseMKMI']." - ".$data['why']." </td>
+=======
+    <td  style="color:blue;">".$data['ordaineddate_anoorg']."</td>
+  </tr>
+  <tr>
+    <td> WHY HAVE YOU CHOSEN MKMI, INC. OR ATWOC FOR MINISTERIAL PAPER? </td>
+     <td colspan="2" style="color:blue;">  ".$data['whyChoseMKMI']."  </td>
+     <td style="color:blue;">  ".$data['why']." </td>
+    
+>>>>>>> Stashed changes
+  </tr>
+
+   <tr>
+    <td> HAVE YOU EVER HAD ANY CIVIL OF CRIMINAL PROCEEDING AGAINST YOU? </td>
+<<<<<<< Updated upstream
+     <td colspan="3" style="color:blue;">  ".$data['civilofcrime']."  </td>
+=======
+     <td colspan="3" style="color:blue;">  ".$data['civilofcrime']."   </td>
+>>>>>>> Stashed changes
+  </tr>
+  <tr>
+    <td> IF YES, EXPLAIN </td>
+     <td colspan="3" style="color:blue;">  ".$data['yesexplain']."  </td>
+  </tr>
+  <tr>
+    <td> ARE THERE CURRENTLY ANY JUDGEMENTS AGAINST YOU? </td>
+<<<<<<< Updated upstream
+     <td colspan="3" style="color:blue;"> ".$data['currentlyjudments']."   </td>
+=======
+     <td colspan="3" style="color:blue;">  ".$data['currentlyjudments']."   </td>
+>>>>>>> Stashed changes
+  </tr>
+  <tr>
+    <td> IF YES, EXPLAIN </td>
+     <td colspan="3" style="color:blue;">  ".$data['yesexplainjudge']."  </td>
+  </tr>
+  <tr>
+    <td> REMARKS </td>
+     <td colspan="3" style="color:blue;">  ".$data['remarks']."  </td>
+  </tr>
+ <tr>
+    <td>  <img src="./ministersig/BAL2023001/FASCA I. BALATERO.jpg" style="width:20%;"></td>
+    <td>  </td>
+    <td> ".$data['createdDate']." </td>
+    <td>  </td>
+  </tr>
+   <tr>
+    <td> APPLICANTS SIGNATURE</td>
+    <td>  </td>
+    <td> DATE </td>
+    <td>  </td>
+  </tr>
+
+</table>
+
+    </div>
+  </main>
+  </body>
+</html>
